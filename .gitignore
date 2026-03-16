@@ -18,3 +18,21 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Assets and uploads - không cần up lên Git
+/public/assets/stock_images/
+/public/assets/stock_videos/
+/public/assets/universal/stock/
+/public/assets/user/
+/storage/framework/sessions/
+/storage/framework/views/
+/storage/logs/
+
+# Backup files
+*.backup
+*.backup-*
+*.bak
+
+# Cache files
+/storage/framework/cache/
+/bootstrap/cache/
