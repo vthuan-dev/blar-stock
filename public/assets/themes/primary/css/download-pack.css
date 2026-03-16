@@ -1,0 +1,537 @@
+/* Shrink entire sidebar column and move down to avoid header overlap */
+body > div.page-wrapper > div > div > section > div.container.py-60 > div.row.g-4 > div.col-xl-4.col-lg-5 > div {
+    transform: scale(0.85);
+    transform-origin: top center;
+    margin-top: 60px;
+}
+
+/* Move Related Assets section up by reducing top spacing */
+body > div.page-wrapper > div > div > section > div.container.py-60 > div:nth-child(2) {
+    margin-top: -160px !important;
+}
+
+/* Reduce padding on Related Assets title */
+body > div.page-wrapper > div > div > section > div.container.py-60 > div:nth-child(2) > h3 {
+    margin-bottom: 10px !important;
+}
+
+/* Download Pack Section Styles - Ultra Compact Version */
+.download-pack-section {
+    background: #fff;
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* On-Demand Option (Simple, No Border) */
+.on-demand-option {
+    margin-bottom: 6px;
+}
+
+.on-demand-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    cursor: pointer;
+    margin: 0;
+    padding: 0;
+}
+
+.on-demand-label input[type="radio"] {
+    width: 15px;
+    height: 15px;
+    margin-top: 1px;
+    cursor: pointer;
+    accent-color: #6b7280;
+    flex-shrink: 0;
+}
+
+.on-demand-content {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.on-demand-left {
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+.on-demand-title {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1f2937;
+    line-height: 1.2;
+}
+
+.on-demand-subtitle {
+    font-size: 10px;
+    color: #6b7280;
+    line-height: 1.1;
+}
+
+.on-demand-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    text-align: right;
+}
+
+.on-demand-price {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1f2937;
+    line-height: 1.1;
+}
+
+.on-demand-unit {
+    font-size: 9px;
+    color: #6b7280;
+}
+
+/* Enhanced License for On-Demand */
+.on-demand-enhanced {
+    margin-left: 21px;
+    margin-top: 4px;
+}
+
+.enhanced-label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    margin: 0;
+}
+
+.enhanced-label input[type="checkbox"] {
+    width: 13px;
+    height: 13px;
+    cursor: pointer;
+    accent-color: #6b7280;
+    flex-shrink: 0;
+}
+
+.enhanced-text {
+    font-size: 11px;
+    color: #6b7280;
+    line-height: 1.1;
+}
+
+.enhanced-label i {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+/* Separator Line */
+.option-separator {
+    border: none;
+    border-top: 1px solid #e5e7eb;
+    margin: 8px 0;
+}
+
+/* One Time Purchase Option (Box with Border) */
+.one-time-option {
+    margin-bottom: 10px;
+}
+
+.one-time-box {
+    border: 1.5px solid #e5e7eb;
+    border-radius: 5px;
+    padding: 8px;
+}
+
+.one-time-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    cursor: pointer;
+    margin: 0;
+    padding: 0;
+}
+
+.one-time-label input[type="radio"] {
+    width: 15px;
+    height: 15px;
+    margin-top: 1px;
+    cursor: pointer;
+    accent-color: #3b82f6;
+    flex-shrink: 0;
+}
+
+.one-time-content {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.one-time-title {
+    font-size: 12px;
+    font-weight: 500;
+    color: #374151;
+    line-height: 1.2;
+}
+
+.one-time-price {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1f2937;
+    line-height: 1.1;
+}
+
+/* Enhanced License for One Time */
+.one-time-enhanced {
+    margin-left: 21px;
+    margin-top: 4px;
+    margin-bottom: 6px;
+}
+
+/* Pack Selector Section */
+.pack-selector {
+    margin-top: 6px;
+}
+
+.pack-selector-title {
+    font-size: 10px;
+    color: #6b7280;
+    margin-bottom: 5px;
+    line-height: 1.2;
+}
+
+.pack-buttons {
+    display: flex;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.pack-btn {
+    flex: 1;
+    min-width: 0;
+    border: 1.5px solid #3b82f6;
+    border-radius: 4px;
+    padding: 5px 3px;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 10px;
+    font-weight: 500;
+    color: #3b82f6;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.1;
+}
+
+.pack-btn:hover {
+    background: #eff6ff;
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.pack-btn.active {
+    background: #3b82f6;
+    color: #fff;
+    border-color: #3b82f6;
+}
+
+.pack-btn-text {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* Download Button - Darker Red */
+.download-action {
+    margin-bottom: 8px;
+}
+
+.btn-download {
+    width: 100%;
+    background: #dc2626;
+    border: none;
+    border-radius: 4px;
+    padding: 9px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+    line-height: 1.1;
+}
+
+.btn-download:hover {
+    background: #b91c1c;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.4);
+}
+
+.btn-download:active {
+    transform: translateY(0);
+}
+
+.btn-download-text {
+    display: inline-block;
+}
+
+/* Pricing Link */
+.pricing-link {
+    text-align: center;
+}
+
+.pricing-link a {
+    font-size: 10px;
+    color: #6b7280;
+    text-decoration: none;
+    transition: color 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    line-height: 1.1;
+}
+
+.pricing-link a i {
+    font-size: 12px;
+}
+
+.pricing-link a:hover {
+    color: #ff4757;
+}
+
+/* Image Details Card - Ultra Compact */
+.custom--card {
+    border-radius: 6px;
+}
+
+.custom--card .card-body {
+    padding: 12px;
+}
+
+.custom--card h5 {
+    font-size: 15px;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.custom--card .mb-2 {
+    margin-bottom: 6px !important;
+}
+
+.custom--card .mb-3 {
+    margin-bottom: 8px !important;
+}
+
+.custom--card .text-muted {
+    font-size: 11px;
+}
+
+.custom--card strong,
+.custom--card p {
+    font-size: 12px;
+}
+
+.custom--card .badge {
+    font-size: 10px;
+    padding: 3px 7px;
+}
+
+.custom--card img.rounded-circle {
+    width: 36px !important;
+    height: 36px !important;
+}
+
+.custom--card .btn--sm {
+    padding: 3px 10px;
+    font-size: 11px;
+}
+
+.custom--card .gap-2 {
+    gap: 0.4rem !important;
+}
+
+.custom--card .gap-3 {
+    gap: 0.6rem !important;
+}
+
+.custom--card .pt-3 {
+    padding-top: 0.6rem !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .download-pack-section {
+        padding: 10px;
+    }
+    
+    .on-demand-title,
+    .one-time-title {
+        font-size: 12px;
+    }
+    
+    .on-demand-subtitle {
+        font-size: 10px;
+    }
+    
+    .on-demand-price,
+    .one-time-price {
+        font-size: 14px;
+    }
+    
+    .pack-buttons {
+        gap: 4px;
+    }
+    
+    .pack-btn {
+        padding: 5px 3px;
+        font-size: 10px;
+    }
+    
+    .btn-download {
+        padding: 9px 14px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+    .download-pack-section {
+        padding: 9px;
+    }
+    
+    .on-demand-label,
+    .one-time-label {
+        gap: 6px;
+    }
+    
+    .on-demand-label input[type="radio"],
+    .one-time-label input[type="radio"] {
+        width: 14px;
+        height: 14px;
+    }
+    
+    .on-demand-content {
+        flex-direction: column;
+        gap: 4px;
+    }
+    
+    .on-demand-right {
+        align-items: flex-start;
+        text-align: left;
+    }
+    
+    .on-demand-title,
+    .one-time-title {
+        font-size: 11px;
+    }
+    
+    .on-demand-subtitle {
+        font-size: 9px;
+    }
+    
+    .on-demand-price,
+    .one-time-price {
+        font-size: 13px;
+    }
+    
+    .on-demand-unit {
+        font-size: 9px;
+    }
+    
+    .on-demand-enhanced,
+    .one-time-enhanced {
+        margin-left: 20px;
+    }
+    
+    .enhanced-text {
+        font-size: 10px;
+    }
+    
+    .pack-buttons {
+        gap: 3px;
+    }
+    
+    .pack-btn {
+        padding: 5px 3px;
+        font-size: 9px;
+    }
+    
+    .btn-download {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+    
+    .pricing-link a {
+        font-size: 9px;
+    }
+}
+
+
+/* Photo Formats Section - Video Formats Style (Pill Badges) */
+.photo-formats-section {
+    background: transparent;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.formats-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 16px;
+}
+
+.formats-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.format-badge-pill {
+    background: #d1d1d1;
+    border-radius: 24px;
+    padding: 10px 20px;
+    display: inline-block;
+    font-size: 15px;
+    color: #1a1a1a;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.format-badge-pill:hover {
+    background: #c0c0c0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .formats-title {
+        font-size: 16px;
+        margin-bottom: 14px;
+    }
+    
+    .formats-badges {
+        gap: 10px;
+    }
+    
+    .format-badge-pill {
+        padding: 8px 16px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .formats-title {
+        font-size: 15px;
+        margin-bottom: 12px;
+    }
+    
+    .formats-badges {
+        gap: 8px;
+    }
+    
+    .format-badge-pill {
+        padding: 7px 14px;
+        font-size: 13px;
+    }
+}

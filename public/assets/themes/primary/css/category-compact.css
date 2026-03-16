@@ -1,0 +1,113 @@
+/* ==================== Category Cards Compact Size ==================== */
+/* Thu nhỏ các category cards trên trang chủ */
+
+/* Giảm khoảng cách từ banner xuống category */
+.category.py-120 {
+    padding-top: 40px !important;
+    padding-bottom: 60px !important;
+}
+
+/* Desktop (màn hình lớn) - mặc định */
+.category__slider {
+    overflow: hidden;
+    position: relative;
+    z-index: 2;
+}
+
+/* Thu nhỏ cards bằng cách giảm WIDTH thực sự thay vì scale */
+.category__card {
+    width: 85% !important;
+    margin: 0 !important;
+    margin-right: auto !important;
+    transition: all 0.3s ease !important;
+}
+
+.category__card:hover {
+    width: 90% !important;
+}
+
+/* Thu nhỏ icon và text */
+.category__card__icon {
+    margin-bottom: 6px !important;
+}
+
+.category__card__txt {
+    font-size: 0.75rem !important;
+    font-weight: 500 !important;
+}
+
+/* Desktop - Giảm khoảng cách xuống gần như sát nhau (1px) */
+.category .slick-list {
+    margin: 0 -0.5px !important;
+}
+
+.category .slick-slide {
+    padding: 0 0.5px !important;
+}
+
+/* Loại bỏ padding của wrapper bên trong slide */
+.category .slick-slide > div {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Tablet và nhỏ hơn (≤991px) */
+@media screen and (max-width: 991px) {
+    .category__card {
+        width: 90% !important;
+    }
+    
+    .category__card:hover {
+        width: 95% !important;
+    }
+    
+    .category .slick-list {
+        margin: 0 -9.5px !important;
+    }
+    
+    .category .slick-slide {
+        padding: 0 9.5px !important;
+    }
+    
+    .category__card__txt {
+        font-size: 0.7rem !important;
+    }
+}
+
+/* Mobile lớn (≤767px) */
+@media screen and (max-width: 767px) {
+    .category__card {
+        width: 92% !important;
+    }
+    
+    .category__card:hover {
+        width: 95% !important;
+    }
+    
+    .category .slick-list {
+        margin: 0 -6px !important;
+    }
+    
+    .category .slick-slide {
+        padding: 0 6px !important;
+    }
+}
+
+/* Mobile nhỏ (≤575px) */
+@media screen and (max-width: 575px) {
+    .category__card {
+        width: 95% !important;
+    }
+    
+    .category__card:hover {
+        width: 98% !important;
+    }
+    
+    .category .slick-list {
+        margin: 0 -5px !important;
+    }
+    
+    .category .slick-slide {
+        padding: 0 5px !important;
+    }
+}

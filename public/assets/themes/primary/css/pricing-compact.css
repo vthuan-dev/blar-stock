@@ -1,0 +1,157 @@
+/* Pricing Cards Compact Layout */
+
+/* Ẩn breadcrumb background */
+.breadcrumb__bg {
+    display: none !important;
+}
+
+/* Gỡ bỏ overlay trắng mờ trên breadcrumb */
+.breadcrumb::before,
+.breadcrumb::after {
+    display: none !important;
+}
+
+.breadcrumb {
+    background: transparent !important;
+}
+
+/* Làm text breadcrumb đậm hơn */
+.breadcrumb .breadcrumb__content h2,
+.breadcrumb .breadcrumb__content .title,
+.breadcrumb__title {
+    color: #000 !important;
+    font-weight: 600 !important;
+    opacity: 1 !important;
+}
+
+.breadcrumb .breadcrumb__content p,
+.breadcrumb__desc {
+    color: #333 !important;
+    opacity: 1 !important;
+}
+
+/* Force text color for all breadcrumb content */
+.breadcrumb__wrapper,
+.breadcrumb__wrapper * {
+    color: #000 !important;
+    opacity: 1 !important;
+}
+
+/* Giảm width của tab content */
+#nav-tabContent {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Giảm width của mỗi tab pane */
+#nav-monthly,
+#nav-annually {
+    max-width: 100%;
+}
+
+/* Giảm width của row chứa cards */
+#nav-monthly > .row,
+#nav-annually > .row {
+    max-width: 2500px; /* Tăng từ 1300px lên 1500px */
+    margin: 0 auto;
+}
+
+/* Giảm width của mỗi card */
+.pricing-plan__card {
+    max-width: 320px; /* Tăng từ 280px lên 320px */
+    margin: 0 auto;
+}
+
+/* Tăng width của column wrapper */
+#nav-monthly > .row > .col-lg-4,
+#nav-annually > .row > .col-lg-4 {
+    flex: 0 0 auto;
+    width: 32%; /* Giảm xuống 32% để 3 cards vừa 1 hàng (32% x 3 = 96%) */
+    margin: 0 0.66%; /* Thêm margin để spacing đều */
+}
+
+@media (max-width: 991px) {
+    #nav-monthly > .row > .col-lg-4,
+    #nav-annually > .row > .col-lg-4 {
+        width: 50%; /* 2 cột trên tablet */
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    #nav-tabContent {
+        max-width: 720px;
+    }
+    
+    #nav-monthly > .row,
+    #nav-annually > .row {
+        max-width: 600px;
+    }
+}
+
+@media (max-width: 767px) {
+    #nav-tabContent {
+        max-width: 100%;
+    }
+    
+    #nav-monthly > .row,
+    #nav-annually > .row {
+        max-width: 100%;
+    }
+    
+    .pricing-plan__card {
+        max-width: 100%;
+    }
+}
+
+/* Override breadcrumb section opacity - force full visibility */
+section.breadcrumb {
+    opacity: 1 !important;
+}
+
+section.breadcrumb * {
+    opacity: 1 !important;
+}
+
+/* Remove any overlay layers */
+section.breadcrumb::before,
+section.breadcrumb::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* Giảm height của breadcrumb section */
+section.breadcrumb {
+    padding: 30px 0 !important;
+    margin: 15px 15px 0 !important;
+}
+
+@media screen and (max-width: 991px) {
+    section.breadcrumb {
+        padding: 25px 0 !important;
+        margin: 10px 10px 0 !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    section.breadcrumb {
+        padding: 20px 0 !important;
+    }
+}
+
+/* Giảm padding-top của pricing section để di chuyển lên */
+.pricing-plan.py-120 {
+    padding-top: 30px !important;
+}
+
+@media screen and (max-width: 991px) {
+    .pricing-plan.py-120 {
+        padding-top: 20px !important;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .pricing-plan.py-120 {
+        padding-top: 15px !important;
+    }
+}

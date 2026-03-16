@@ -1,0 +1,23 @@
+/* Fix dropdown menu being covered by header-search */
+
+/* Ensure header dropdown menus appear above header-search */
+.header .dropdown-menu {
+    z-index: 1000 !important;
+}
+
+/* Reduce header-search z-index to allow dropdowns to show */
+.header-search,
+.hs-v2 {
+    z-index: 100 !important;
+}
+
+/* Ensure header itself stays on top */
+.header {
+    z-index: 999 !important;
+}
+
+/* Make sure dropdown is visible when open */
+.header .nav-menu .custom--dropdown:hover > .dropdown-menu,
+.header .nav-menu .dropdown:hover > .dropdown-menu {
+    z-index: 1000 !important;
+}

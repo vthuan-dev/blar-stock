@@ -1,0 +1,58 @@
+body > div.page-wrapper > div > div > div > div.container > div > div > div:nth-child(1) /* Authors Page - Breadcrumb Height Reduction & Transparent Background */
+section.breadcrumb {
+    padding: 20px 0 !important;
+    margin: 15px 15px 0 !important;
+    margin-bottom: 0 !important;
+    background: transparent !important;
+}
+
+/* Ẩn background image nếu có */
+section.breadcrumb .breadcrumb__bg {
+    display: none !important;
+}
+
+/* Remove pseudo elements */
+section.breadcrumb::before,
+section.breadcrumb::after {
+    display: none !important;
+}
+
+/* Text màu đen đậm 100% */
+h1.breadcrumb__title,
+.breadcrumb__wrapper h1 {
+    color: #000000 !important;
+    opacity: 1 !important;
+    font-weight: 600 !important;
+}
+
+p.breadcrumb__desc,
+.breadcrumb__wrapper p {
+    color: #000000 !important;
+    opacity: 1 !important;
+}
+
+/* Giảm padding-top của content section để di chuyển lên */
+section.py-120 {
+    padding-top: 30px !important;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+    section.breadcrumb {
+        padding: 15px 0 !important;
+    }
+    
+    section.py-120 {
+        padding-top: 25px !important;
+    }
+}
+
+@media (max-width: 575px) {
+    section.breadcrumb {
+        padding: 10px 0 !important;
+    }
+    
+    section.py-120 {
+        padding-top: 20px !important;
+    }
+}

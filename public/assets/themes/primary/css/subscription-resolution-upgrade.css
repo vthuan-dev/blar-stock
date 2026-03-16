@@ -1,0 +1,192 @@
+/* Subscription Resolution Upgrade Styles - Copy from On Demand */
+.pack-selector-v2 .pack-buttons-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+}
+
+/* Add resolution label styling */
+.pack-selector-v2 .pack-selector-label {
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+/* Use same styling as On demand pack-btn-v2 - Copy exact styles */
+.pack-btn-v2.subscription-resolution-btn {
+    flex: 1;
+    min-width: 52px;
+    border: 2px solid #d1d5db;
+    border-radius: 6px;
+    padding: 10px 6px;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+    text-align: center;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+
+.pack-btn-v2.subscription-resolution-btn:hover {
+    border-color: #3b82f6;
+    background: #eff6ff;
+    color: #3b82f6;
+}
+
+.pack-btn-v2.subscription-resolution-btn.active {
+    background: #eff6ff;
+    color: #3b82f6;
+    border-color: #3b82f6;
+}
+
+/* Enhanced License Checkbox for Subscription */
+.enhanced-checkbox-wrapper {
+    margin-top: 15px;
+    padding: 12px 0;
+}
+
+/* Reduce padding-top for On demand Enhanced License checkbox */
+.on-demand-option .enhanced-checkbox-wrapper {
+    margin-top: -8px;
+    padding-top: 0px;
+    padding-bottom: 8px;
+}
+
+/* Reduce padding-top for Subscription Enhanced License checkbox */
+.one-time-option .enhanced-checkbox-wrapper {
+    margin-top: -8px;
+    padding-top: 0px;
+    padding-bottom: 8px;
+}
+
+/* Reduce margin-top for Download Action section - Override parent constraints */
+.download-pack-section .download-action-v2,
+.download-pack-section__body .download-action-v2,
+.custom--card .download-action-v2 {
+    margin-top: -48px !important;
+    padding-top: 0px !important;
+    position: relative !important;
+    z-index: 1 !important;
+}
+
+/* Additional override for parent containers */
+.download-pack-section__body {
+    padding-bottom: 0px !important;
+}
+
+.download-pack-section.custom--card.mb-4.border-0 > div {
+    padding-bottom: 0px !important;
+}
+
+.enhanced-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 0;
+}
+
+.subscription-enhanced-checkbox {
+    width: 18px;
+    height: 18px;
+    accent-color: #28a745;
+}
+
+.enhanced-text {
+    flex: 1;
+    color: #333;
+    font-weight: 500;
+}
+
+.enhanced-price {
+    color: #28a745;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.enhanced-info {
+    color: #6c757d;
+    font-size: 16px;
+    cursor: help;
+}
+
+.enhanced-info:hover {
+    color: #007bff;
+}
+
+/* Responsive adjustments - Match original pack-btn-v2 */
+@media (max-width: 576px) {
+    .pack-selector-v2 .pack-buttons-row {
+        gap: 6px;
+    }
+    
+    .pack-btn-v2.subscription-resolution-btn {
+        padding: 8px 6px;
+        font-size: 13px;
+    }
+}
+
+/* Move See all plans section up */
+.download-pack-section .see-all-plans,
+.download-pack-section__body .see-all-plans,
+.custom--card .see-all-plans {
+    margin-top: -20px !important;
+    padding-top: 0px !important;
+    position: relative !important;
+    z-index: 1 !important;
+}
+/* Move pack-unit (price) in subscription resolution buttons to the right - Override with higher specificity */
+.pack-btn-v2.subscription-resolution-btn .resolution-row .pack-unit {
+    margin-left: auto !important;
+    text-align: right !important;
+    flex-shrink: 0 !important;
+}
+
+/* Ensure resolution-row uses flexbox properly */
+.pack-btn-v2.subscription-resolution-btn .resolution-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    gap: 8px !important;
+}
+
+/* Override any conflicting styles */
+.one-time-option .pack-btn-v2.subscription-resolution-btn .pack-unit {
+    margin-left: auto !important;
+    text-align: right !important;
+    flex-shrink: 0 !important;
+}
+/* Adjust padding to move content left */
+.pack-btn-v2.subscription-resolution-btn {
+    padding-left: 4px !important;
+    padding-right: 6px !important;
+}
+/* Move pack-quantity (resolution name) to the right */
+.pack-btn-v2.subscription-resolution-btn .pack-quantity {
+    margin-left: 2px !important;
+    padding-left: 2px !important;
+}
+
+/* Center both pack-quantity and pack-unit in subscription resolution buttons */
+.pack-btn-v2.subscription-resolution-btn .resolution-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    gap: 3px !important;
+}
+
+.pack-btn-v2.subscription-resolution-btn .resolution-row .pack-quantity,
+.pack-btn-v2.subscription-resolution-btn .resolution-row .pack-unit {
+    margin: 0 !important;
+    text-align: center !important;
+}

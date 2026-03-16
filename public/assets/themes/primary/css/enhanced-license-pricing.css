@@ -1,0 +1,278 @@
+/* Enhanced License Pricing System - Resolution Selector & Price Calculator */
+
+/* Resolution Selector */
+.resolution-selector {
+    margin-bottom: 20px;
+}
+
+.resolution-selector-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+.resolution-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.resolution-btn {
+    flex: 1;
+    min-width: 100px;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.resolution-btn:hover {
+    border-color: #007bff;
+    background: #f8f9fa;
+}
+
+.resolution-btn.active {
+    border-color: #007bff;
+    background: #e7f3ff;
+}
+
+.resolution-btn-name {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.resolution-btn-price {
+    display: block;
+    font-size: 14px;
+    color: #666;
+}
+
+.resolution-btn.active .resolution-btn-name {
+    color: #007bff;
+}
+
+.resolution-btn.active .resolution-btn-price {
+    color: #007bff;
+}
+
+/* Enhanced License Toggle */
+.enhanced-license-section {
+    margin-bottom: 20px;
+    padding: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: #f8f9fa;
+}
+
+.enhanced-license-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    user-select: none;
+}
+
+.enhanced-license-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.enhanced-license-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.enhanced-license-info {
+    flex: 1;
+}
+
+.enhanced-license-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 2px;
+}
+
+.enhanced-license-subtitle {
+    font-size: 13px;
+    color: #666;
+}
+
+.enhanced-license-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #28a745;
+}
+
+.enhanced-license-benefits {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #dee2e6;
+    display: none;
+}
+
+.enhanced-license-benefits.show {
+    display: block;
+}
+
+.enhanced-license-benefits ul {
+    margin: 0;
+    padding-left: 20px;
+    list-style: none;
+}
+
+.enhanced-license-benefits li {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 6px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.enhanced-license-benefits li:before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* Price Calculator Display */
+.price-calculator-display {
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 2px solid #007bff;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.price-breakdown {
+    margin-bottom: 16px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.price-row-label {
+    color: #666;
+}
+
+.price-row-value {
+    font-weight: 600;
+    color: #333;
+}
+
+.price-row.enhanced {
+    color: #28a745;
+}
+
+.price-row.enhanced .price-row-value {
+    color: #28a745;
+}
+
+.price-divider {
+    height: 1px;
+    background: #dee2e6;
+    margin: 12px 0;
+}
+
+.price-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 12px;
+    border-top: 2px solid #333;
+}
+
+.price-total-label {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+}
+
+.price-total-value {
+    font-size: 24px;
+    font-weight: 700;
+    color: #007bff;
+}
+
+/* Download Button */
+.download-action-enhanced {
+    margin-bottom: 16px;
+}
+
+.btn-download-enhanced {
+    width: 100%;
+    padding: 16px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.btn-download-enhanced:hover {
+    background: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.btn-download-enhanced:active {
+    transform: translateY(0);
+}
+
+.btn-download-enhanced i {
+    font-size: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .resolution-buttons {
+        flex-direction: column;
+    }
+    
+    .resolution-btn {
+        min-width: 100%;
+    }
+    
+    .price-total-value {
+        font-size: 20px;
+    }
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.enhanced-license-benefits.show {
+    animation: fadeIn 0.3s ease;
+}

@@ -1,0 +1,280 @@
+/* New Pricing System CSS */
+
+/* Tab Switcher */
+.purchase-type-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+    background: #f5f5f5;
+    padding: 4px;
+    border-radius: 8px;
+}
+
+.purchase-type-tabs .tab-btn {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    background: transparent;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.purchase-type-tabs .tab-btn.active {
+    background: white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Tab Content */
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* Pack Selector Grid */
+.pack-selector-new {
+    margin-bottom: 20px;
+}
+
+.pack-selector-title {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.pack-buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+    gap: 10px;
+}
+
+.pack-btn-new {
+    padding: 16px 12px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: white;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-align: center;
+}
+
+.pack-btn-new:hover {
+    border-color: hsl(var(--base));
+    transform: translateY(-2px);
+}
+
+.pack-btn-new.active {
+    border-color: hsl(var(--base));
+    background: hsl(var(--base) / 0.05);
+}
+
+.pack-quantity {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.pack-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: hsl(var(--base));
+    margin-bottom: 2px;
+}
+
+.pack-per-image {
+    font-size: 12px;
+    color: #666;
+}
+
+.pack-savings {
+    margin-top: 6px;
+    font-size: 11px;
+    color: #22c55e;
+    font-weight: 600;
+}
+
+/* Enhanced License Box */
+.enhanced-license-box {
+    margin: 20px 0;
+    padding: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+.enhanced-checkbox-label {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    margin: 0;
+}
+
+.enhanced-checkbox-label input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 12px;
+    cursor: pointer;
+}
+
+.enhanced-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex: 1;
+}
+
+.enhanced-title {
+    font-weight: 600;
+    font-size: 14px;
+    display: block;
+}
+
+.enhanced-subtitle {
+    font-size: 12px;
+    color: #666;
+    display: block;
+}
+
+.enhanced-price {
+    font-size: 18px;
+    font-weight: 700;
+    color: hsl(var(--base));
+}
+
+/* Price Summary */
+.price-summary {
+    padding: 16px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.price-divider {
+    height: 1px;
+    background: #e0e0e0;
+    margin: 12px 0;
+}
+
+.price-total-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+}
+
+/* Subscription Plans */
+.subscription-box {
+    padding: 20px 0;
+}
+
+.subscription-note {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.subscription-plans {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.subscription-plan {
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    display: block;
+}
+
+.subscription-plan:hover {
+    border-color: hsl(var(--base));
+}
+
+.subscription-plan input[type="radio"] {
+    display: none;
+}
+
+.subscription-plan input[type="radio"]:checked + .plan-content {
+    border-left: 4px solid hsl(var(--base));
+    padding-left: 12px;
+}
+
+.plan-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.plan-quantity {
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 4px;
+}
+
+.plan-per-image {
+    font-size: 13px;
+    color: #666;
+}
+
+.plan-price {
+    font-size: 24px;
+    font-weight: 700;
+    color: hsl(var(--base));
+}
+
+.plan-period {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.plan-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    background: hsl(var(--base) / 0.1);
+    color: hsl(var(--base));
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-top: 4px;
+}
+
+.plan-badge.best {
+    background: #22c55e;
+    color: white;
+}
+
+.subscription-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px;
+    background: #f9f9f9;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .pack-buttons-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .plan-content {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+}

@@ -1,0 +1,56 @@
+/* CSV Modal Arrow and Link Position Fixes */
+
+/* Adjust download link position - align with Step 2 heading */
+#csvUploadModal .modal-body .d-flex.justify-content-between a {
+    margin-left: auto !important;
+    margin-right: 10 !important;
+}
+
+/* Style for SVG collapse arrow icon */
+.collapse-arrow-icon {
+    width: 24px !important;
+    height: 24px !important;
+    transition: transform 0.3s ease !important;
+    margin-left: 1rem !important;
+    flex-shrink: 0 !important;
+}
+
+.collapse-arrow-icon path {
+    fill: #333 !important;
+}
+
+/* Rotate arrow when collapse is expanded */
+#csvCollapseBtn[aria-expanded="true"] .collapse-arrow-icon {
+    transform: rotate(180deg) !important;
+}
+
+/* Hover effect for collapse button */
+#csvCollapseBtn:hover .collapse-arrow-icon path {
+    fill: #dc3545 !important;
+}
+
+/* Make sure button doesn't hide the arrow */
+#csvCollapseBtn {
+    text-decoration: none !important;
+    background: transparent !important;
+}
+
+#csvCollapseBtn:hover {
+    text-decoration: none !important;
+    background: transparent !important;
+}
+
+#csvCollapseBtn:focus {
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Align "Our requirements" column to left */
+#csvUploadModal .table td:last-child {
+    text-align: left !important;
+    vertical-align: top !important;
+}
+
+#csvUploadModal .table th:last-child {
+    text-align: left !important;
+}

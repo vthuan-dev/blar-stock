@@ -1,0 +1,30 @@
+/* Giảm padding-bottom của statistics section */
+.dashboard .py-30 > .row > div:nth-child(1) {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+/* Giảm padding-bottom và height của container first child (statistics row) */
+.dashboard .container > div > div > div:nth-child(1) {
+    padding-bottom: 0 !important;
+    margin-bottom: 0 !important;
+    max-height: 180px !important;
+    overflow: visible !important;
+}
+
+/* Giảm margin-top của chart section (second row) */
+.dashboard .container > div > div > div:nth-child(2) {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* Giảm height của statistics cards */
+.dashboard .stats-card-compact {
+    min-height: 75px !important;
+    padding: 0.5rem !important;
+}
+
+/* Di chuyển card đầu tiên xuống để căn chỉnh */
+.dashboard .row.g-2 > div:nth-child(1) .stats-card-compact {
+    margin-top: 0.25rem !important;
+}
